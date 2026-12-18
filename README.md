@@ -1,8 +1,8 @@
 # Ember & Tide Duel
 
-![make.fun bounty](https://make.fun/badge/best-card-game-20261218-0000.svg)
-![rank](https://make.fun/badge/best-card-game-20261218-0000/Humaedi95/ember-tide-duel/rank.svg)
-![reward](https://make.fun/badge/best-card-game-20261218-0000/Humaedi95/ember-tide-duel/reward.svg)
+[![make.fun · best-card-game-20261218-0000](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/Humaedi95/ember-tide-duel/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/Humaedi95/ember-tide-duel/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
 
 A lantern-lit 1v1 card duel in the browser. You are the Lantern-Bearer; across
 the table sits the **Keeper of the Ninth Lantern** — and her hand lies **face
